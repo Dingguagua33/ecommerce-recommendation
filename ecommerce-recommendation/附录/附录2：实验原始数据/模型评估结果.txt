@@ -1,0 +1,16 @@
+电商推荐系统评估结果
+
+一、ALS模型结果（Top-10推荐）
+Precision: 0.0063
+Recall: 0.0208
+F1: 0.0096
+NDCG: 0.0088
+
+二、BPR模型结果（Top-10推荐）
+Precision: 0.0125
+Recall: 0.0521
+F1: 0.0202
+NDCG: 0.0225
+
+三、结论
+BPR模型优于ALS模型，特别是在Recall和NDCG指标上。

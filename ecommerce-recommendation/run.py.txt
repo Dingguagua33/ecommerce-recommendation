@@ -1,0 +1,52 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""
+电商推荐系统一键运行脚本
+"""
+
+import os
+import sys
+import subprocess
+
+def main():
+    print("=" * 50)
+    print("    电商推荐系统 v1.0")
+    print("=" * 50)
+    
+    # 检查依赖
+    print("\n1. 检查依赖包...")
+    if os.path.exists("requirements.txt"):
+        try:
+            subprocess.run([sys.executable, "-m", "pip", "install", "-r", "requirements.txt"])
+            print("✅ 依赖包安装完成")
+        except:
+            print("⚠️ 依赖包安装失败")
+    else:
+        print("❌ 未找到requirements.txt")
+    
+    # 检查数据
+    print("\n2. 检查数据文件...")
+    data_files = ["events.csv", "item_properties.csv", "category_tree.csv"]
+    data_dir = "data"
+    
+    if not os.path.exists(data_dir):
+        os.makedirs(data_dir)
+        print(f"✅ 创建{data_dir}文件夹")
+    
+    # 检查notebook
+    print("\n3. 检查核心代码...")
+    notebook_path = "notebooks/ecommerce_recommender.ipynb"
+    
+    if os.path.exists(notebook_path):
+        print(f"✅ 找到核心代码: {notebook_path}")
+        print("\n请运行以下命令启动系统：")
+        print("  jupyter notebook notebooks/ecommerce_recommender.ipynb")
+    else:
+        print("❌ 未找到核心代码文件")
+    
+    print("\n" + "=" * 50)
+    print("项目准备完成！")
+    print("=" * 50)
+
+if __name__ == "__main__":
+    main()

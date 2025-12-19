@@ -1,0 +1,17 @@
+电商推荐系统实验数据说明
+
+一、使用数据集
+数据集：Retailrocket电商数据集
+来源：Kaggle (https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset)
+包含文件：events.csv, item_properties.csv, category_tree.csv
+
+二、数据处理
+1. 采样30%数据加速实验
+2. 过滤交互少于3次的用户和商品
+3. 添加事件权重：浏览=1，加购=3，购买=5
+
+三、训练测试划分
+- 训练集：80% (367条记录)
+- 测试集：20% (92条记录)
+- 训练用户：127人
+- 训练商品：196个

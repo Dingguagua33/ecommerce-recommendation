@@ -1,0 +1,25 @@
+运行日志摘要
+===========
+
+一、数据加载
+2025-12-07 17:31:36 - INFO - Loading datasets...
+2025-12-07 17:31:37 - INFO - Original events shape: (2756101, 5)
+2025-12-07 17:31:37 - INFO - Sampled events shape: (826830, 5)
+
+二、模型训练
+2025-12-07 17:32:27 - INFO - Training ALS model...
+2025-12-07 17:32:27 - INFO - ALS training completed
+2025-12-07 17:32:27 - INFO - Training BPR model...
+2025-12-07 17:32:27 - INFO - BPR training completed
+
+三、评估结果
+2025-12-07 17:33:01 - INFO - Evaluating als model...
+原始测试用户数: 60
+有效训练用户数: 127
+可评估用户数: 48
+
+四、最终结果
+ALS模型 - Top-10:
+  Precision=0.0063, Recall=0.0208, NDCG=0.0088
+BPR模型 - Top-10:
+  Precision=0.0125, Recall=0.0521, NDCG=0.0225
